@@ -9,18 +9,18 @@
 const portfolioConfig = {
   academicProjects: {
     ecopoint: {
-      publicationAuthorized: false,
-      systemUrl: '',
-      repositoryUrl: '',
-      images: [], // [{ src: 'assets/projetos/ecopoint/demo.webp', alt: 'Descrição da tela', caption: 'Visão do sistema' }]
-      documentation: [] // [{ label: 'Documentação técnica', url: 'assets/projetos/ecopoint/documentacao.pdf' }]
+    publicationAuthorized: true,
+    systemUrl: 'https://ecopoint-demo.vercel.app/',
+    repositoryUrl: '',
+    images: [],
+    documentation: []
     },
     hypermarketing: {
-      publicationAuthorized: false,
-      systemUrl: '',
-      repositoryUrl: '',
-      images: [],
-      documentation: []
+    publicationAuthorized: true,
+    systemUrl: 'https://hypermarketing-final-public.vercel.app/',
+    repositoryUrl: '',
+    images: [],
+    documentation: []
     },
     vitamed: {
       publicationAuthorized: false,
