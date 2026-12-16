@@ -33,11 +33,35 @@ const portfolioConfig = {
 
   // Somente PDFs revisados e autorizados. Cada conquista pode ter vários arquivos.
   achievementDocuments: {
-    '2026': [], // [{ label: 'Certificado OBMEP', url: 'assets/conquistas/obmep-2026.pdf' }]
-    '2025': [],
-    '2024': [],
-    '2023': []
-  },
+  '2026': [
+    {
+      label: 'Comprovante de Menção Honrosa - OBMEP',
+      url: 'assets/conquistas/2026-obmep-comprovante-provisorio.pdf'
+    },
+    {
+      label: 'Certificado OBA 2026',
+      url: 'assets/conquistas/2026-oba.pdf'
+    }
+  ],
+  '2025': [
+    {
+      label: 'Registro fotográfico de medalhas',
+      url: 'assets/conquistas/medalhas-registro-fotografico.pdf'
+    }
+  ],
+  '2024': [
+    {
+      label: 'Certificado OBA 2024',
+      url: 'assets/conquistas/2024-oba.pdf'
+    }
+  ],
+  '2023': [
+    {
+      label: 'Certificado de Destaque Acadêmico',
+      url: 'assets/conquistas/2023-destaque-academico.pdf'
+    }
+  ]
+},
 
   // Itens com visible: true aparecem na seção Projetos individuais.
   // Exemplo fictício de estrutura (não é exibido):
