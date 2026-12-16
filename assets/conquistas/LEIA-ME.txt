@@ -1,0 +1,4 @@
+Acrescente apenas certificados e registros de medalhas em formato PDF, já
+revisados e autorizados. Remova dados pessoais que não devam ser divulgados.
+Configure cada PDF no ano correspondente em portfolioConfig.achievementDocuments,
+no arquivo script.js. Nenhum botão aparece antes de cadastrar um documento.

@@ -1,0 +1,3 @@
+Insira apenas capturas reais e documentação próprias autorizadas.
+Use as subpastas por projeto e configure os caminhos em script.js.
+Não inclua código privado, bancos de dados, credenciais ou informação de terceiros.

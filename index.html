@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Samara Moreira — desenvolvimento Full Stack, arquitetura de software e integração de sistemas.">
+  <meta name="theme-color" content="#0a0b13">
+  <title>Samara Moreira | Desenvolvimento de Sistemas</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir ao conteúdo</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Samara Moreira — início"><span class="monogram" aria-hidden="true">S<span>M</span></span><span>Samara <strong>Moreira<span class="brand-dot">.</span></strong></span></a>
+      <button class="menu-button" id="menu" type="button" aria-expanded="false" aria-controls="links"><span class="hamburger" aria-hidden="true"></span><span id="menu-label">Menu</span></button>
+      <div id="links" class="nav-links">
+        <a href="#inicio" aria-current="location">Início</a>
+        <a href="#sobre">Sobre mim</a>
+        <a href="#competencias">Competências</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#conquistas">Conquistas</a>
+        <a href="#curriculos">Currículos</a>
+        <a href="#contato" class="nav-contact">Contato <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+    <div class="reading-progress" aria-hidden="true"><span id="reading-progress"></span></div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section id="inicio" class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="kicker"><span class="signal-dot"></span> Técnica em Desenvolvimento de Sistemas</p>
+          <h1><span class="hero-greeting">Olá, eu sou</span><span class="first-name">Samara</span> <span class="gradient-text">Moreira<span class="period">.</span></span></h1>
+          <p class="hero-lead">Desenvolvimento Full Stack <span>&amp;</span><br class="desktop-break"> Arquitetura de Software</p>
+          <p class="hero-description">Em início de carreira, construindo soluções com lógica, curiosidade e aprendizado contínuo.</p>
+          <div class="actions">
+            <a class="button primary" href="#projetos">Explorar projetos <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#curriculos">Ver currículos <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-grid" aria-hidden="true"></div>
+          <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="profile-explorer" aria-labelledby="explore-title">
+            <div class="explorer-heading"><span class="explorer-mark" aria-hidden="true">&lt;/&gt;</span><div><p class="explorer-kicker">Áreas de atuação</p><h2 id="explore-title">Explore meu perfil</h2></div></div>
+            <p class="explorer-intro">Escolha uma área para conhecer minhas competências e acessar o currículo correspondente.</p>
+            <div class="profile-tabs" id="profile-tabs" role="tablist" aria-label="Áreas de atuação" hidden>
+              <button type="button" role="tab" id="tab-tech" aria-controls="perfil-tech" aria-selected="true">Tecnologia</button>
+              <button type="button" role="tab" id="tab-admin" aria-controls="perfil-admin" aria-selected="false" tabindex="-1">Administrativo</button>
+              <button type="button" role="tab" id="tab-log" aria-controls="perfil-log" aria-selected="false" tabindex="-1">Logística</button>
+              <button type="button" role="tab" id="tab-pcd" aria-controls="perfil-pcd" aria-selected="false" tabindex="-1">Generalista (PcD)</button>
+            </div>
+            <div class="profile-panel" id="perfil-tech">
+              <h3>Desenvolvimento Full Stack</h3><p>Backend, integração de hardware e software e arquitetura em camadas, com experiência em projetos acadêmicos.</p>
+              <ul class="tags" aria-label="Tecnologias"><li>JavaScript</li><li>Node.js</li><li>Arduino</li><li>SQLite</li></ul>
+              <a class="button primary profile-download" href="assets/curriculos/Samara-Moreira-Tecnologia.pdf" download aria-label="Baixar currículo de Tecnologia em PDF">Baixar currículo <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="profile-panel" id="perfil-admin">
+              <h3>Organização e planejamento</h3><p>Prática acadêmica em distribuição de tarefas, acompanhamento de entregas, organização de documentos e comunicação.</p>
+              <ul class="tags" aria-label="Competências administrativas"><li>Google Docs</li><li>Google Sheets</li><li>Cronogramas</li></ul>
+              <a class="button primary profile-download" href="assets/curriculos/Samara-Moreira-Administrativo.pdf" download aria-label="Baixar currículo Administrativo em PDF">Baixar currículo <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="profile-panel" id="perfil-log">
+              <h3>Controle de informações</h3><p>Interesse em processos logísticos, organização de registros e acompanhamento de atividades, com prática acadêmica em validação de contagens.</p>
+              <ul class="tags" aria-label="Competências de logística"><li>Google Sheets</li><li>Registros</li><li>Controle de processos</li></ul>
+              <a class="button primary profile-download" href="assets/curriculos/Samara-Moreira-Logistica.pdf" download aria-label="Baixar currículo de Logística em PDF">Baixar currículo <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="profile-panel" id="perfil-pcd">
+              <h3>Pessoa com Deficiência (PcD)</h3><p>Perfil generalista voltado a oportunidades de início de carreira em Tecnologia, Administrativo e Logística.</p>
+              <ul class="tags" aria-label="Competências gerais"><li>Raciocínio lógico</li><li>Comunicação</li><li>Trabalho em equipe</li></ul>
+              <a class="button primary profile-download" href="assets/curriculos/Samara-Moreira-Generalista-PcD.pdf" download aria-label="Baixar currículo generalista PcD em PDF">Baixar currículo <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-meta"><span><strong>Local de atuação:</strong> Betim/MG, preferencialmente Centro</span><span class="hero-meta-divider" aria-hidden="true"></span><span><strong>Disponibilidade:</strong> 8h às 18h, de segunda a sexta-feira</span></div>
+      </div>
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="wrap">
+        <div class="section-heading"><p class="kicker">Trajetória</p><h2>Sobre mim<span>.</span></h2></div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p class="intro">Meu interesse pela matemática me aproximou da programação e de todo o processo de construção de sistemas.</p>
+            <p>Sou formada no ensino médio e no curso técnico em Desenvolvimento de Sistemas pela Escola Estadual João Paulo I, em Betim (MG), em 2026.</p>
+            <p>Tenho experiência acadêmica em backend, integração de hardware e software, decisões arquiteturais e organização de equipes. Utilizo IA como apoio ao desenvolvimento e ao aprendizado, buscando ampliar minha autonomia técnica.</p>
+            <p>Pretendo cursar Sistemas de Informação e aprofundar meus conhecimentos em estatística e Ciência de Dados.</p>
+          </div>
+          <blockquote class="quote-panel">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p>“A vida funciona como um Software: Nasce, Projeta, Executa, Testa, Corrige e Evolui.”</p>
+            <div class="quote-line" aria-hidden="true"></div><cite>Samara Moreira</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencias" class="section section-tinted">
+      <div class="wrap">
+        <div class="section-heading"><p class="kicker">Conhecimentos e habilidades</p><h2>Competências<span>.</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><h3>Desenvolvimento</h3><p>Experiência acadêmica</p><ul class="tags" aria-label="Tecnologias"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>SQLite</li><li>APIs REST</li></ul></article>
+          <article class="skill-card"><span class="skill-icon" aria-hidden="true">[ ]</span><h3>Arquitetura e integração</h3><p>Prática em projetos acadêmicos</p><ul class="tags" aria-label="Conhecimentos"><li>Camadas</li><li>UML</li><li>C4</li><li>Arduino</li><li>Testes de integração</li><li>GitHub</li></ul></article>
+          <article class="skill-card"><span class="skill-icon blue-icon" aria-hidden="true">Σ</span><h3>Em desenvolvimento</h3><p>Conhecimentos e objetivos de estudo</p><ul class="tags" aria-label="Estudos"><li>MongoDB</li><li>MySQL</li><li>Python</li><li>Estatística</li><li>Inglês A2 (autodeclarado)</li></ul></article>
+          <article class="skill-card"><span class="skill-icon blue-icon" aria-hidden="true">+</span><h3>Competências comportamentais</h3><p>Vivência acadêmica e perfil de aprendizado</p><ul class="tags" aria-label="Habilidades"><li>Organização de equipes</li><li>Gerenciamento</li><li>Comunicação com a cliente</li><li>Curiosidade</li><li>Aprendizado contínuo</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section project-section">
+      <div class="wrap">
+        <div class="section-heading wide-heading"><div><p class="kicker">Projetos acadêmicos</p><h2>Soluções em prática<span>.</span></h2></div><p>Projetos desenvolvidos durante minha formação técnica, com destaque para as soluções e minhas contribuições individuais.</p></div>
+
+        <div class="project-list">
+          <article class="project-card eco" id="ecopoint">
+            <div class="project-content">
+              <p class="project-type">TCC · 2026 <span>Projeto coletivo</span></p>
+              <h3>EcoPoint</h3>
+              <p class="project-summary">Descarte inteligente de latas integrado a um sistema de fidelidade.</p>
+              <ul class="tags" aria-label="Tecnologias do EcoPoint"><li>Node.js</li><li>SQLite</li><li>Arduino</li><li>REST</li></ul>
+              <div class="project-role"><strong>Minha contribuição</strong><p>Backend, integração Arduino/software, diagramas C4 e decisões de arquitetura, com apoio de IA.</p></div>
+              <details class="case-details">
+                <summary>Conhecer o projeto <span class="details-indicator" aria-hidden="true"></span></summary>
+                <dl class="project-details">
+                  <div><dt>Problema abordado</dt><dd>Como integrar o descarte de latas a um sistema de fidelidade?</dd></div>
+                  <div><dt>Escopo acadêmico</dt><dd>Integração de um sensor a um sistema de registro de descartes metálicos e contagem, com validação de funcionamento na formação técnica.</dd></div>
+                </dl>
+                <div class="media-gallery" data-gallery="ecopoint" hidden></div>
+              </details>
+              <div class="project-links" data-project="ecopoint"><span class="pending"><i></i> Publicação em breve</span></div>
+            </div>
+          </article>
+
+          <article class="project-card hyper" id="hypermarketing">
+            <div class="project-content">
+              <p class="project-type">Interdisciplinar II <span>Projeto coletivo</span></p>
+              <h3>HyperMarketing</h3>
+              <p class="project-summary">Site acadêmico para um buffet, com registro de interações e painel administrativo.</p>
+              <ul class="tags" aria-label="Tecnologias do HyperMarketing"><li>Express</li><li>SQLite</li><li>JavaScript</li></ul>
+              <div class="project-role"><strong>Minha contribuição</strong><p>Backend, gerenciamento, diagramas e comunicação com a cliente.</p></div>
+              <details class="case-details">
+                <summary>Conhecer o projeto <span class="details-indicator" aria-hidden="true"></span></summary>
+                <dl class="project-details">
+                  <div><dt>Problema abordado</dt><dd>Como apresentar um buffet na web e registrar interações?</dd></div>
+                  <div><dt>Escopo acadêmico</dt><dd>Desenvolvimento para fins acadêmicos, com painel administrativo. Não implantado na empresa.</dd></div>
+                </dl>
+                <div class="media-gallery" data-gallery="hypermarketing" hidden></div>
+              </details>
+              <div class="project-links" data-project="hypermarketing"><span class="pending"><i></i> Publicação em breve</span></div>
+            </div>
+          </article>
+
+          <article class="project-card vita" id="vitamed">
+            <div class="project-content">
+              <p class="project-type">Interdisciplinar I <span>Projeto acadêmico</span></p>
+              <h3>VitaMed</h3>
+              <p class="project-summary">Desenvolvimento de uma interface frontend voltada à gestão veterinária.</p>
+              <ul class="tags" aria-label="Tecnologias do VitaMed"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-role"><strong>Minha contribuição</strong><p>Participação no desenvolvimento da interface durante a formação técnica.</p></div>
+              <details class="case-details">
+                <summary>Conhecer o projeto <span class="details-indicator" aria-hidden="true"></span></summary>
+                <dl class="project-details">
+                  <div><dt>Problema abordado</dt><dd>Como estruturar uma interface para gestão veterinária?</dd></div>
+                  <div><dt>Escopo acadêmico</dt><dd>Projeto restrito ao frontend, registro de evolução acadêmica; não é apresentado como sistema completo.</dd></div>
+                </dl>
+                <div class="media-gallery" data-gallery="vitamed" hidden></div>
+              </details>
+              <div class="project-links" data-project="vitamed"><span class="pending"><i></i> Publicação em breve</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="individual-section" id="individual-section" hidden>
+          <h3>Projetos individuais</h3>
+          <div id="individual-projects" class="individual-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conquistas" class="section section-tinted">
+      <div class="wrap">
+        <div class="section-heading wide-heading"><div><p class="kicker">Reconhecimentos acadêmicos</p><h2>Conquistas<span>.</span></h2></div><p>Uma trajetória de aprendizado, matemática, estratégia e ciência.</p></div>
+        <ol class="timeline">
+          <li class="timeline-item"><time datetime="2026">2026</time><div class="timeline-card"><h3>Menção honrosa — OBMEP</h3><p>Participação na 29ª OBA.</p><div class="achievement-documents" data-achievement="2026" hidden></div></div></li>
+          <li class="timeline-item"><time datetime="2025">2025</time><div class="timeline-card"><h3>1º lugar — Xadrez juvenil, JEB</h3><div class="achievement-documents" data-achievement="2025" hidden></div></div></li>
+          <li class="timeline-item"><time datetime="2024">2024</time><div class="timeline-card"><h3>3º lugar — Xadrez, JEB e Partage</h3><p>Participação na 27ª OBA e palestra de empreendedorismo.</p><div class="achievement-documents" data-achievement="2024" hidden></div></div></li>
+          <li class="timeline-item"><time datetime="2023">2023</time><div class="timeline-card"><h3>2º lugar — Feira de Ciências</h3><p>Projeto com Arduino, categoria Engenharias. Destaque acadêmico no primeiro bimestre.</p><div class="achievement-documents" data-achievement="2023" hidden></div></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="curriculos" class="section">
+      <div class="wrap">
+        <div class="section-heading"><p class="kicker">Documentos profissionais</p><h2>Currículos<span>.</span></h2></div>
+        <div class="resume-grid">
+          <article class="resume-card"><div class="resume-head"><span class="file-icon" aria-hidden="true"><i></i><b></b></span><span class="file-type">PDF</span></div><h3>Tecnologia</h3><p>Desenvolvimento Full Stack em início de carreira.</p><a class="button secondary download-button" href="assets/curriculos/Samara-Moreira-Tecnologia.pdf" download aria-label="Baixar currículo de Tecnologia em PDF">Baixar currículo <span aria-hidden="true">↓</span></a></article>
+          <article class="resume-card"><div class="resume-head"><span class="file-icon" aria-hidden="true"><i></i><b></b></span><span class="file-type">PDF</span></div><h3>Administrativo</h3><p>Organização e planejamento.</p><a class="button secondary download-button" href="assets/curriculos/Samara-Moreira-Administrativo.pdf" download aria-label="Baixar currículo Administrativo em PDF">Baixar currículo <span aria-hidden="true">↓</span></a></article>
+          <article class="resume-card"><div class="resume-head"><span class="file-icon" aria-hidden="true"><i></i><b></b></span><span class="file-type">PDF</span></div><h3>Logística</h3><p>Controle de informações e processos.</p><a class="button secondary download-button" href="assets/curriculos/Samara-Moreira-Logistica.pdf" download aria-label="Baixar currículo de Logística em PDF">Baixar currículo <span aria-hidden="true">↓</span></a></article>
+          <article class="resume-card"><div class="resume-head"><span class="file-icon" aria-hidden="true"><i></i><b></b></span><span class="file-type">PDF</span></div><h3>Generalista (PcD)</h3><p>Oportunidades de início de carreira em Tecnologia, Administrativo e Logística.</p><a class="button secondary download-button" href="assets/curriculos/Samara-Moreira-Generalista-PcD.pdf" download aria-label="Baixar currículo generalista PcD em PDF">Baixar currículo <span aria-hidden="true">↓</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section contact-section">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div><p class="kicker">Contatos profissionais</p><h2>Vamos conversar<span>?</span></h2><p>Betim/MG, preferencialmente no Centro de Betim. Disponibilidade das 8h às 18h, de segunda a sexta-feira.</p><div class="email-row"><a class="email-link" href="mailto:samara.deeptech@gmail.com">samara.deeptech@gmail.com</a><button class="copy-email" id="copy-email" type="button" hidden>Copiar e-mail</button></div><p id="copy-status" class="copy-status" role="status" aria-live="polite"></p></div>
+          <div class="contact-actions"><a class="button primary" href="mailto:samara.deeptech@gmail.com">Enviar e-mail <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/samaradeeptech" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://www.linkedin.com/in/samara-moreira-6285b5412/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-layout"><span>© 2026 Samara Moreira · HTML, CSS e JavaScript</span><a href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a></div></footer>
+</body>
+</html>
