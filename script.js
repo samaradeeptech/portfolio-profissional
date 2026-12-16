@@ -23,11 +23,11 @@ const portfolioConfig = {
     documentation: []
     },
     vitamed: {
-      publicationAuthorized: false,
-      systemUrl: '',
-      repositoryUrl: '',
-      images: [],
-      documentation: []
+    publicationAuthorized: true,
+    systemUrl: 'https://vitamed-demo-ten.vercel.app/',
+    repositoryUrl: '',
+    images: [],
+    documentation: []
     }
   },
 
